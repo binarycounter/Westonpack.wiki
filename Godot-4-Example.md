@@ -35,7 +35,7 @@ get_controls
 # Adjust these to your paths and desired godot version
 GAMEDIR=/$directory/ports/your_port_folder
 godot_runtime="godot_4.2.2"
-godot_executable="godot422.${DEVICE_ARCH}"
+godot_executable="godot422.$DEVICE_ARCH"
 pck_filename="YourGame.pck"
 gptk_filename="YourControls.gptk"
 
@@ -83,7 +83,7 @@ $GPTOKEYB "$godot_executable" -c "$GAMEDIR/$gptk_filename" &
 # Start Westonpack and Godot
 # Put CRUSTY_SHOW_CURSOR=1 after "env" if you need a mouse cursor
 $ESUDO env $weston_dir/westonwrap.sh headless noop kiosk crusty_x11egl \
-XDG_DATA_HOME=$CONFDIR $GAMEDIR/$godot_executable \
+XDG_DATA_HOME=$CONFDIR $godot_dir/$godot_executable \
 --rendering-driver opengl3_es --audio-driver ALSA --main-pack $GAMEDIR/$pck_filename
 
 #Clean up after ourselves
