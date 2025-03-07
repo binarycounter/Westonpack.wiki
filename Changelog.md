@@ -16,7 +16,7 @@
 - This forces executable to link against crusty as it's not available anywhere but LD_LIBRARY_PATH
 - Only rarely needed, but useful to have in the tool set. I used this for Open Hexagon
 
-## Wesonpack 0.2.6
+## Westonpack 0.2.6
 
 **Rocknix (Mali) is now fully supported**
 - `libwayland-egl` is now no longer in `LD_LIBRARY_PATH` on Rocknix systems, allowing SDL2 to initialize correctly
