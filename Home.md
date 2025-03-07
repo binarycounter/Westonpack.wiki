@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/99e77686-3bd3-43b3-8cbf-292c80c75476)
 
-Current Version 0.2.6.1
+[Current Version 0.2.6.1](Changelog)
 
 # Intro
 Westonpack is a runtime for PortMaster that allows several programs that rely on X11, Wayland and OpenGL to run. It contains a full Wayland/X11 environment and several compatibility layers that bridge the gap between the game and your system. All the various puzzle pieces are controlled by the `westonwrap.sh` script, that allows you set up Westonpack in various ways, to best suit your program.
@@ -11,11 +11,11 @@ Contact me (@BinaryCounter) on Discord for help!
 
 This runtime provides compatibility for the following engines. This list is not exhaustive, nor does it guarantee compatibility.
 
-- [Godot 4](Godot4.md)
-- [Java](Java.md)
-- [libGDX](libGDX.md)
-- [SFML](SFML.md)
-- [SDL2 (X11)](SDL2X11.md)
+- [Godot 4](Godot-4-Example)
+- [Java](Java-Example)
+- [LibGDX](LibGDX-Example)
+- [SFML](SFML-Example)
+- [SDL2 (X11)](SDL2-on-X11-Example)
 - SDL3
 - Allegro
 - Ruffle
@@ -23,9 +23,9 @@ This runtime provides compatibility for the following engines. This list is not 
 - Wine (experimental)
 ... Many more.
 <br>
-- [Pure XLib games](Xlib.md)
-- [Most GL Loaders relying on GLX (GLAD, GLFW, GLEW, etc)](GLX.md)
-- [Most GLES Loaders relying on X11 EGL (GLAD, GLFW)](X11EGL.md)
+- [Pure XLib games](Xlib-Example)
+- [Most GL Loaders relying on GLX (GLAD, GLFW, GLEW, etc)](OpenGL-2-Example)
+- [Most GLES Loaders relying on X11 EGL (GLAD, GLFW)](OpenGL-ES-Example)
 
 
 ## Feature set
