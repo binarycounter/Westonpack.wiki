@@ -239,6 +239,7 @@ This package comes with support for different shells and rendering modes. Depend
 - The mode `headless noop kiosk crusty_glx_gl4es` has decent compatibility and performance for GL2 and GLES2 games
 - `strace -f -e file` is your friend to debug library loading issues, `crustydebug=_debug` for debugging GL context issues, `gdb --args` for debugging segfaults
 - You can load libraries only on mali or panfrost systems by using `WRAPPED_LIBRARY_PATH_MALI` and `WRAPPED_LIBRARY_PATH_PANFROST`. This can help you exclude X11 related libraries on Panfrost systems.
+- unsetting `LD_PRELOAD= ` in `[env_var_2]` can in rare cases be useful if the app loads libEGL or libGLX at runtime. There is a quirk with some OSes that causes this to fail if crusty is in LD_PRELOAD.
 - You can force an app to link against crusty instead of system libraries by replacing the string "libEGL.so" or "libGLX.so" with "libCRU.so". This is useful e.g for GLAD EGL/GLX loaders. This can be done on device aswell with this python3 oneliner:
 ```bash
 python3 -c "f=open('game_executable','r+b'); d=f.read().replace(b'libEGL.so', b'libCRU.so').replace(b'libGLX.so', b'libCRU.so'); f.seek(0); f.write(d); f.close()"
