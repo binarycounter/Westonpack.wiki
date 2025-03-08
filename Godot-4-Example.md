@@ -30,7 +30,6 @@ else
 fi
 source $controlfolder/control.txt
 get_controls
-> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Adjust these to your paths and desired godot version
 GAMEDIR=/$directory/ports/your_port_folder
@@ -38,6 +37,9 @@ godot_runtime="godot_4.2.2"
 godot_executable="godot422.$DEVICE_ARCH"
 pck_filename="YourGame.pck"
 gptk_filename="YourControls.gptk"
+
+# Logging
+> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Create directory for save files
 CONFDIR="$GAMEDIR/conf/"
