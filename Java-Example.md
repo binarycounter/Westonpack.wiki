@@ -112,13 +112,15 @@ else
 fi
 source $controlfolder/control.txt
 get_controls
-> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Adjust these to your paths and desired java version
 GAMEDIR=/$directory/ports/your_port_folder
 java_runtime="zulu17.54.21-ca-jre17.0.13-linux"
 jar_filename="YourGame.jar"
 gptk_filename="YourControls.gptk"
+
+# Logging
+> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Create directory for save files
 CONFDIR="$GAMEDIR/conf/"
