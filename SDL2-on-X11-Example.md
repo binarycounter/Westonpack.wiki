@@ -36,7 +36,6 @@ else
 fi
 source $controlfolder/control.txt
 get_controls
-> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Adjust these to your paths
 GAMEDIR=/$directory/ports/your_port_folder
@@ -44,7 +43,8 @@ game_executable="your_game.aarch64"
 gptk_filename="YourControls.gptk"
 game_libs=$GAMEDIR/libs.${DEVICE_ARCH}/:$LD_LIBRARY_PATH
 x11sdl_path="$GAMEDIR/x11sdllib/"
-
+# Logging
+> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Create directory for save files
 CONFDIR="$GAMEDIR/conf/"
@@ -103,7 +103,6 @@ else
 fi
 source $controlfolder/control.txt
 get_controls
-> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Adjust these to your paths
 GAMEDIR=/$directory/ports/your_port_folder
@@ -112,6 +111,8 @@ gptk_filename="YourControls.gptk"
 game_libs=$GAMEDIR/libs.${DEVICE_ARCH}/:$LD_LIBRARY_PATH
 x11sdl_path="$GAMEDIR/x11sdllib/"
 
+# Logging
+> "$GAMEDIR/log.txt" && exec > >(tee "$GAMEDIR/log.txt") 2>&1
 
 # Create directory for save files
 CONFDIR="$GAMEDIR/conf/"
